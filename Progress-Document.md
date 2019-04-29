@@ -1,9 +1,15 @@
 Welcome to the CSAir_user_review_classification wiki!
 
 ## Methods tried
+### supervised method tried
 * vectorized method: use sklearn multi-class classifier to directly predict for 10 class labels
 * build 10 separate classifiers for each class label, using logistic regression and Multinomial Naive Bayes
-* used 百度百科 word2vec pre-trained model to build word embedding, and feed into CNN
+* word2vec + Neural Network: used 百度百科 word2vec pre-trained model to build word embedding, and feed into CNN
+
+### semi-supervised method tried
+
+### unsupervised method tried
+
 
 ## Methods to try
 * Doc2Vec
