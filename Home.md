@@ -37,6 +37,7 @@ Plot the kmeans clustering results(by initializing 10 groups), after applied PCA
 * implement **cross validation** => see if performance improve?
 * continue work on **semi-supervised** learning for label propagation
 * plot **Precision-Recall Curves** for word2vec vectorized method & 10 separate classifiers => [reference](https://towardsdatascience.com/machine-learning-multiclass-classification-with-imbalanced-data-set-29f6a177c1a) 
+* add information from **Knowledge graph**
 
 ## Resources backup
 ### 中文语料库
