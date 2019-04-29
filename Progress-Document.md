@@ -8,10 +8,10 @@ Welcome to the CSAir_user_review_classification wiki!
 
 ### semi-supervised method tried
 * using sklearn label propagation, based on all labeled data and 5000 unlabeled data
-  * applied kernel = knn and kernel = rbf
+  * applied kernel = knn and kernel = rbf (with prediction result output as csv file in res folder)
 
 ### unsupervised method tried
-
+![kmeans clustering result](https://github.com/yuanlii/CSAir_user_review_classification/blob/master/images/clustering_kmeans.png)
 
 ## Methods to try
 * Doc2Vec
