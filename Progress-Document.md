@@ -7,6 +7,8 @@ Welcome to the CSAir_user_review_classification wiki!
 * word2vec + Neural Network: used 百度百科 word2vec pre-trained model to build word embedding, and feed into CNN
 
 ### semi-supervised method tried
+* using sklearn label propagation, based on all labeled data and 5000 unlabeled data
+  * applied kernel = knn and kernel = rbf
 
 ### unsupervised method tried
 
