@@ -14,6 +14,10 @@ Welcome to the CSAir_user_review_classification wiki!
 Plot the kmeans clustering results(by initializing 10 groups), after applied PCA and get two principal components. The diagram shows that kmeans clustering cannot very well capture the boundary of data.
 ![kmeans clustering result](https://github.com/yuanlii/CSAir_user_review_classification/blob/master/images/clustering_kmeans.png)
 
+* TODO: 
+  * applied other clustering methods, one assumption is that k-means is most suitable for linear clustering, and hard for it to handle non-linear separation; so far trying Spectral Clustering, yet it takes too long to run
+  * plot T-SNE: yet it takes too long to run
+
 ## Methods to try
 * Doc2Vec
 * try [**Collaborative Filtering**](https://www.analyticsvidhya.com/blog/2016/06/quick-guide-build-recommendation-engine-python/) for semi-supervised learning
