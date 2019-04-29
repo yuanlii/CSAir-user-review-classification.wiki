@@ -26,7 +26,12 @@ Plot the kmeans clustering results(by initializing 10 groups), after applied PCA
   * plot T-SNE: yet it takes too long to run
 
 ## Methods to try
-* Doc2Vec
+* FastText:
+  * file: fastText.ipynb
+  * pre-trained model path: codes/fasttext_train_data/model.bin => using ~6400 user reviews (labeled + 5000 unlabeled)
+  * TODO: pre-trained model above has poor performance 
+     * try use more data for training fastText model
+
 * try [**Collaborative Filtering**](https://www.analyticsvidhya.com/blog/2016/06/quick-guide-build-recommendation-engine-python/) for semi-supervised learning
 * use own data to train **fasttext** or **word2vec** => feed into neural network
 * implement **cross validation** => see if performance improve?
