@@ -11,6 +11,7 @@ Welcome to the CSAir_user_review_classification wiki!
   * applied kernel = knn and kernel = rbf (with prediction result output as csv file in res folder)
 
 ### unsupervised method tried
+Plot the kmeans clustering results(by initializing 10 groups), after applied PCA and get two principal components. The diagram shows that kmeans clustering cannot very well capture the boundary of data.
 ![kmeans clustering result](https://github.com/yuanlii/CSAir_user_review_classification/blob/master/images/clustering_kmeans.png)
 
 ## Methods to try
