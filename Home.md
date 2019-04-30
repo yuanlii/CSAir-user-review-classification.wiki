@@ -6,7 +6,9 @@ Welcome to the CSAir_user_review_classification wiki!
 * build 10 separate classifiers for each class label, using logistic regression and Multinomial Naive Bayes
 * word2vec + Neural Network: used 百度百科 word2vec pre-trained model to build word embedding, and feed into CNN
   * files: word2vec_v2.1.ipynb
-* _(TODO)_ : get the AUC_ROC scores of each method tried
+* _(TODO)_ : 
+  * get the AUC_ROC scores of each method tried
+  * use random embedding for word not exists in the pre-trained model
 
 ### semi-supervised method tried
 * using sklearn label propagation, based on all labeled data and 5000 unlabeled data
