@@ -31,8 +31,8 @@ Plot the kmeans clustering results(by initializing 10 groups), after applied PCA
 * FastText:
   * file: fastText.ipynb
   * pre-trained model path: codes/fasttext_train_data/model.bin => using ~6400 user reviews (labeled + 5000 unlabeled)
-  * pre-trained model above has poor performance 
-     * try using pre-trained model downloaded from [official page](https://fasttext.cc/docs/en/crawl-vectors.html)
+  * pre-trained model above has poor performance (finished)
+     * try using pre-trained model downloaded from [official page](https://fasttext.cc/docs/en/crawl-vectors.html) 
      * (todo: screenshot)
 
 
