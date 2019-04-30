@@ -31,8 +31,10 @@ Plot the kmeans clustering results(by initializing 10 groups), after applied PCA
 * FastText:
   * file: fastText.ipynb
   * pre-trained model path: codes/fasttext_train_data/model.bin => using ~6400 user reviews (labeled + 5000 unlabeled)
-  * TODO: pre-trained model above has poor performance 
-     * try use more data for training fastText model
+  * pre-trained model above has poor performance 
+     * try using pre-trained model downloaded from [official page](https://fasttext.cc/docs/en/crawl-vectors.html)
+     * (todo: screenshot)
+
 
 * try [**Collaborative Filtering**](https://www.analyticsvidhya.com/blog/2016/06/quick-guide-build-recommendation-engine-python/) for semi-supervised learning
 * use own data to train **fasttext** or **word2vec** => feed into neural network
