@@ -49,8 +49,6 @@ Plot the kmeans clustering results(by initializing 10 groups), after applied PCA
 * add information from **Knowledge graph**
 
 ## MISC
-* TODO:
-  * fix unlabeled data preprocessing => still observe non-Chinese characters
 
 ## Resources backup
 ### 中文语料库
