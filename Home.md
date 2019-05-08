@@ -6,7 +6,7 @@ Welcome to the CSAir_user_review_classification wiki!
 * build 10 separate classifiers for each class label, using logistic regression and Multinomial Naive Bayes
   * implement GridSearch CV() for each label class, i.e., for each label class, it shares the same modeling method, such as Logistic Regression(), SVC(), etc., yet have different hyper parameters which would generate the best performance in each label class. So far, the best performance is SVC, with 52% accuracy. _(updated: 05/03/2019)_
      * file: multi_class_CV_svc.ipynb
-  * TODO: implement Cross validation on vectorized method
+  * implement Cross validation on vectorized method
      * file: set_manual_threshold_v5.2.ipynb
 
 * word2vec + Neural Network: used 百度百科 word2vec pre-trained model to build word embedding, and feed into CNN
