@@ -85,8 +85,8 @@
         * using '/Source_Data/sgns.target.word*word.dynwin5.thr10.neg5.dim300.iter5' pretrained Chinese word vectors
             * downloaded from:[Baidu Encyclopedia 百度百科 300d word](https://github.com/Embedding/Chinese*Word*Vectors)
         * tutorial & code reference: 
-            * https://keras*cn*docs.readthedocs.io/zh_CN/latest/blog/word_embedding/ 
-            * https://github.com/keras*team/keras/blob/master/examples/pretrained_word_embeddings.py
+            * [在Keras模型中使用预训练的词向量](https://keras-cn-docs.readthedocs.io/zh_CN/latest/blog/word_embedding/) 
+            * [keras official github page - pretrained_word_embeddings.py](https://github.com/keras-team/keras/blob/master/examples/pretrained_word_embeddings.py)
             
 * word2vec_v2.ipynb: (Most recent)
 * method: use pretrained word2vec 百度百科 + CNN
@@ -148,7 +148,7 @@ codes can be deprecated or moved to archive:
 
 references from online resources:
     * 搜狐新闻文本分类：[机器学习大乱斗](https://www.jianshu.com/p/e21b570a6b8a)
-    * [用户行为分析 用wiki百科中文语料训练word2vec模型]((https://blog.csdn.net/hereiskxm/article/details/49664845)
+    * [用户行为分析 用wiki百科中文语料训练word2vec模型](https://blog.csdn.net/hereiskxm/article/details/49664845)
           
       
    
