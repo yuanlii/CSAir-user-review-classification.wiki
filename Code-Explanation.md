@@ -138,6 +138,7 @@
   
 
 codes can be deprecated or moved to archive: 
+
     * basic_pipeline_setup_v2.ipynb
     * basic_pipeline_setup.ipynb
     * text_processing.ipynb
@@ -147,8 +148,9 @@ codes can be deprecated or moved to archive:
         
 
 references from online resources:
-    * 搜狐新闻文本分类：[机器学习大乱斗](https://www.jianshu.com/p/e21b570a6b8a)
-    * [用户行为分析 用wiki百科中文语料训练word2vec模型](https://blog.csdn.net/hereiskxm/article/details/49664845)
+
+* 搜狐新闻文本分类：[机器学习大乱斗](https://www.jianshu.com/p/e21b570a6b8a)
+* [用户行为分析 用wiki百科中文语料训练word2vec模型](https://blog.csdn.net/hereiskxm/article/details/49664845)
           
       
    
